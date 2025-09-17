@@ -1,9 +1,8 @@
-/* eslint-disable @typescript-eslint/no-var-requires */
-const plugin = require('tailwindcss/plugin')
+import plugin from 'tailwindcss/plugin'
+import defaultTheme from 'tailwindcss/defaultTheme'
 
 /** @type {import('tailwindcss').Config} */
 
-const defaultTheme = require('tailwindcss/defaultTheme')
 export default {
   darkMode: ['class'],
   content: [
@@ -133,10 +132,10 @@ export default {
           'scrollbar-width': 'none'
         },
         '.noSelect': {
-          '-webkit-user-select': 'none', /* Chrome, Safari */
-          '-moz-user-select': 'none',    /* Firefox */
-          '-ms-user-select': 'none',     /* Internet Explorer/Edge */
-          'user-select': 'none'         /* Tiêu chuẩn */
+          '-webkit-user-select': 'none' /* Chrome, Safari */,
+          '-moz-user-select': 'none' /* Firefox */,
+          '-ms-user-select': 'none' /* Internet Explorer/Edge */,
+          'user-select': 'none' /* Tiêu chuẩn */
         }
       }
 
